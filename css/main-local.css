@@ -3,14 +3,14 @@
 @media print {
   @page {
     size: A4 portrait;
-    margin: 5mm;
+    margin: 6mm 8mm;
   }
 
   html,
   body#ik5n {
     background: #ffffff !important;
-    font-size: 12px !important;
-    line-height: 1.22 !important;
+    font-size: 13.5px !important;
+    line-height: 1.3 !important;
     width: 100% !important;
     height: auto !important;
     margin: 0 !important;
@@ -20,41 +20,54 @@
   }
 
   div#i5uh3.page {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 268mm !important;
     box-shadow: none !important;
     margin: 0 !important;
     max-width: none !important;
     width: 100% !important;
     padding: 0 !important;
+    zoom: 1 !important;
   }
 
   header#izimj.header {
     display: block !important;
-    border-bottom-width: 3px !important;
-    padding: 4px 10px 6px !important;
+    border-bottom: 3px solid #1f5f7a !important;
+    padding: 4px 10px 8px !important;
+    zoom: 1 !important;
   }
 
   h1#ilvdk.header-name {
-    font-size: 22px !important;
-    line-height: 1.08 !important;
+    font-size: 26px !important;
+    line-height: 1.1 !important;
   }
 
   p#ihxvg.header-title {
-    font-size: 13px !important;
-    margin: 2px 0 4px !important;
+    font-size: 15px !important;
+    margin: 2px 0 6px !important;
   }
 
   ul#iej0t.contact {
-    font-size: 11px !important;
-    gap: 2px 12px !important;
+    font-size: 12.5px !important;
+    gap: 4px 14px !important;
+    align-items: center !important;
   }
 
   ul#iej0t.contact img,
   ul#iej0t.contact svg {
-    width: 13px !important;
-    height: 13px !important;
+    width: 14px !important;
+    height: 14px !important;
+  }
+
+  #i8xqp {
+    display: flex !important;
+    align-items: center !important;
+    margin-left: -8px !important;
   }
 
   div#iu2eu.body {
+    flex: 1 1 auto !important;
     display: flex !important;
     flex-direction: row !important;
     align-items: stretch !important;
@@ -62,15 +75,17 @@
 
   main#i2rvt.main {
     display: block !important;
-    flex: 1 1 65% !important;
-    padding: 6px 12px 0 !important;
+    flex: 1 1 66% !important;
+    padding: 10px 14px 6px 8px !important;
+    zoom: 1 !important;
   }
 
   aside#iowpe.aside {
     display: block !important;
-    flex: 1 1 35% !important;
-    padding: 6px 10px 0 !important;
+    flex: 1 1 34% !important;
+    padding: 10px 10px 6px 12px !important;
     background: #f4f7f9 !important;
+    zoom: 1 !important;
   }
 
   #summary {
@@ -78,7 +93,7 @@
   }
 
   .section {
-    margin-bottom: 6px !important;
+    margin-bottom: 10px !important;
   }
 
   .section:last-child,
@@ -90,47 +105,51 @@
   }
 
   .section-title {
-    font-size: 14px !important;
-    margin-bottom: 3px !important;
+    font-size: 16.5px !important;
+    margin-bottom: 5px !important;
     padding-bottom: 2px !important;
     break-after: avoid;
     page-break-after: avoid;
   }
 
   .entry {
-    margin-bottom: 5px !important;
+    margin-bottom: 8px !important;
     break-inside: avoid;
     page-break-inside: avoid;
   }
 
   .entry-title {
-    font-size: 12.5px !important;
+    font-size: 14.5px !important;
   }
 
   .entry-sub,
   .entry-date {
-    font-size: 11px !important;
-    margin: 0 0 2px !important;
+    font-size: 12.5px !important;
+    margin: 1px 0 3px !important;
   }
 
   p,
   .entry-list li,
   .plain-list li {
-    font-size: 11.5px !important;
-    line-height: 1.2 !important;
-    margin-bottom: 2px !important;
+    font-size: 13.2px !important;
+    line-height: 1.3 !important;
+    margin-bottom: 3px !important;
+  }
+
+  code {
+    font-size: 0.92em !important;
   }
 
   .entry-list {
-    padding-left: 14px !important;
+    padding-left: 16px !important;
   }
 
   .tags {
-    gap: 3px !important;
+    gap: 4px !important;
   }
 
   .tag {
-    font-size: 10.5px !important;
-    padding: 1px 5px !important;
+    font-size: 12px !important;
+    padding: 2px 6px !important;
   }
 }
